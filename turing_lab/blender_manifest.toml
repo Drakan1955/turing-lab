@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "turing_lab"
+version = "1.0.0"
+name = "Turing Lab"
+tagline = "Reaction-diffusion patterns as reliefs and perforated sculptures"
+maintainer = "Drakan <drakan.addons@gmail.com>"
+type = "add-on"
+
+website = "https://github.com/Drakan1955/turing-lab"
+support = "https://github.com/Drakan1955/turing-lab/issues"
+
+tags = ["Add Mesh"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Drakan"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc"]
